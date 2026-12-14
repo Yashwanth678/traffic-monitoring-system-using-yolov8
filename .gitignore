@@ -1,0 +1,16 @@
+# Virtual environment (never upload this - it is huge)
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary file made by launcher.py while a run is active
+_tms_run.py
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
